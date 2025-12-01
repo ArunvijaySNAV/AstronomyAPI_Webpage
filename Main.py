@@ -35,4 +35,10 @@ with open("image.jpg", "wb") as file:
 
 
 st.header(title)
+
+if not os.path.exists("image.jpg"):
+    st.info("Oops! image does not exists...")
+else:
+    st.image("image.jpg")
+
 st.write(description)
